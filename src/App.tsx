@@ -200,6 +200,7 @@ export function App() {
           <nav className="gawi-nav" aria-label="가위 도구">
             <a href="https://image.gawi.cc/">이미지 가위</a>
             <a href="/" aria-current="page">PDF 가위</a>
+            <a href="https://qr.gawi.cc/">QR 가위</a>
           </nav>
           <span className="gawi-privacy">
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
